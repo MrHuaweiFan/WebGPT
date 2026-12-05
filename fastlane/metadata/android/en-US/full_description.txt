@@ -26,3 +26,6 @@ WebView switcher
 Known limitations
 • Voice dictation may refuse to start even with permissions granted. Switching to another WebView can fix it.
 • Google sign-in is sometimes blocked by Google in Android WebViews ("browser or app may not be secure"). Email sign-in works, and trying another WebView can help.
+
+
+WebGPT is an independent, unofficial client. It is not affiliated with, endorsed by, or sponsored by OpenAI. "ChatGPT" is a trademark of OpenAI. 
