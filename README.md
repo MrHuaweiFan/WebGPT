@@ -75,7 +75,7 @@ WebGPT is the base app of a family of WebView wrappers for other websites. Each 
 
 The app is written in Kotlin with Material 3. Tech stack: AGP 8.2.2, Gradle 8.5, JDK 17+, compileSdk 34, minSdk 21, targetSdk 34, Material 1.12.0, androidx.recyclerview 1.3.2, androidx.webkit 1.10.0, androidx.core-splashscreen 1.0.1, R8 enabled.
 
-The repository ships F-Droid / Fastlane metadata under fastlane/metadata/android/en-US/. The changelog for each release is changelogs/<versionCode>.txt.
+The repository ships F-Droid / Fastlane metadata under `fastlane/metadata/android/en-US/`. The changelog for each release is `changelogs/<versionCode>.txt`.
 
 ## Credits
 
